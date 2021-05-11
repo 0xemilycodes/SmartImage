@@ -1,0 +1,12 @@
+# Random local ignores for AuroraDeck
+*.log
+*.tmp
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+docs/.DS_Store
+AGENTS.md
+*.sqlite3
+*.swp
+.DS_Store
