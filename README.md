@@ -13,3 +13,8 @@ AuroraDeck is a solo-side project generator that stitches together the flavors o
 - docs that read like a logbook—every entry notes how far along the build felt
 
 This repository will be treated like an authentic solo repo: every change is small, timestamped in the past, and committed with a human tone.
+
+## Notes and tooling
+- `docs/notes.md` keeps an afternoon diary of what felt done.
+- `docs/workflow.md` and `docs/roadmap.md` describe the weekly cadence and upcoming tweaks.
+- CLI helpers live in `auroradeck.cli` and the scripts folder (e.g., `scripts/refresh_deck.py`).
