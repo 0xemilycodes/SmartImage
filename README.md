@@ -18,3 +18,6 @@ This repository will be treated like an authentic solo repo: every change is sma
 - `docs/notes.md` keeps an afternoon diary of what felt done.
 - `docs/workflow.md` and `docs/roadmap.md` describe the weekly cadence and upcoming tweaks.
 - CLI helpers live in `auroradeck.cli` and the scripts folder (e.g., `scripts/refresh_deck.py`).
+
+## Progress tracking
+- Every log entry is designed to look like a solo journal entry; see `docs/changelog.md` for the overall timeline.
